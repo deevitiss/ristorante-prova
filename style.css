@@ -1,0 +1,152 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap');
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body {
+  font-family:'Poppins', sans-serif;
+  background:#0f0f0f;
+  color:#f5f5f5;
+}
+
+/* HEADER */
+.header {
+  position:fixed;
+  top:0;
+  width:100%;
+  padding:25px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:10;
+}
+
+.logo {
+  font-family:'Playfair Display', serif;
+  font-size:22px;
+}
+
+.btn {
+  border:1px solid #f5f5f5;
+  padding:10px 25px;
+  color:#f5f5f5;
+  text-decoration:none;
+}
+
+.btn.big {
+  padding:16px 45px;
+  font-size:18px;
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero-content {
+  animation: fade 2s ease;
+}
+
+.hero h1 {
+  font-family:'Playfair Display', serif;
+  font-size:64px;
+  margin-bottom:20px;
+}
+
+.hero p {
+  font-size:18px;
+  letter-spacing:1px;
+}
+
+/* SCENE */
+.scene {
+  display:flex;
+  min-height:100vh;
+}
+
+.scene.reverse {
+  flex-direction:row-reverse;
+}
+
+.scene img {
+  width:50%;
+  object-fit:cover;
+}
+
+.scene-text {
+  width:50%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding:80px;
+}
+
+.scene-text h2 {
+  font-family:'Playfair Display', serif;
+  font-size:42px;
+  margin-bottom:20px;
+}
+
+.scene-text p {
+  font-size:18px;
+  line-height:1.6;
+}
+
+/* FINALE */
+.finale {
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.finale h2 {
+  font-family:'Playfair Display', serif;
+  font-size:48px;
+  margin-bottom:40px;
+}
+
+/* FOOTER */
+.footer {
+  text-align:center;
+  padding:40px;
+  font-size:14px;
+  opacity:.6;
+}
+
+/* ANIMATION */
+@keyframes fade {
+  from { opacity:0; transform:translateY(40px); }
+  to { opacity:1; transform:translateY(0); }
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .scene, .scene.reverse {
+    flex-direction:column;
+  }
+
+  .scene img,
+  .scene-text {
+    width:100%;
+  }
+
+  .hero h1 {
+    font-size:42px;
+  }
+}
